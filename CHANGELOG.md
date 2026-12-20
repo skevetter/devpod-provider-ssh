@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.6](https://github.com/skevetter/devpod-provider-ssh/compare/v0.2.5...v0.2.6) (2026-12-20)
+
+
+### Bug Fixes
+
+* **deps:** update module golang.org/x/crypto to v0.62.0 ([#85](https://github.com/skevetter/devpod-provider-ssh/issues/85)) ([bf79081](https://github.com/skevetter/devpod-provider-ssh/commit/bf790811e18f94955a7836346e8c4bed8e3ae6ee))
+
 ## [0.2.5](https://github.com/skevetter/devpod-provider-ssh/compare/v0.2.4...v0.2.5) (2026-12-20)
 
 
