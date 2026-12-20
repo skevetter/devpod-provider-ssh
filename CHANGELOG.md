@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.5](https://github.com/skevetter/devpod-provider-ssh/compare/v0.2.4...v0.2.5) (2026-12-20)
+
+
+### Bug Fixes
+
+* **deps:** update module github.com/skevetter/devpod to v0.26.3 ([#83](https://github.com/skevetter/devpod-provider-ssh/issues/83)) ([5bf61e2](https://github.com/skevetter/devpod-provider-ssh/commit/5bf61e2754fa1acac11bcb1090b951c704e46142))
+
 ## [0.2.4](https://github.com/skevetter/devpod-provider-ssh/compare/v0.2.3...v0.2.4) (2026-12-20)
 
 
