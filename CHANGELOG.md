@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.7](https://github.com/skevetter/devpod-provider-ssh/compare/v0.2.6...v0.2.7) (2026-12-21)
+
+
+### Bug Fixes
+
+* **deps:** update module github.com/onsi/gomega to v1.47.2 ([#89](https://github.com/skevetter/devpod-provider-ssh/issues/89)) ([07734f5](https://github.com/skevetter/devpod-provider-ssh/commit/07734f5df88863d3f06eff2031a2613ec23e6daa))
+
 ## [0.2.6](https://github.com/skevetter/devpod-provider-ssh/compare/v0.2.5...v0.2.6) (2026-12-20)
 
 
