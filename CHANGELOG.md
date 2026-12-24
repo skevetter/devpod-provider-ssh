@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.11](https://github.com/skevetter/devpod-provider-ssh/compare/v0.2.10...v0.2.11) (2026-12-24)
+
+
+### Bug Fixes
+
+* **deps:** update module github.com/onsi/ginkgo/v2 to v2.40.2 ([#99](https://github.com/skevetter/devpod-provider-ssh/issues/99)) ([61e8908](https://github.com/skevetter/devpod-provider-ssh/commit/61e8908cbaf79458f4d397cffb9a304e9332498d))
+
 ## [0.2.10](https://github.com/skevetter/devpod-provider-ssh/compare/v0.2.9...v0.2.10) (2026-12-23)
 
 
