@@ -5,7 +5,7 @@ go 1.26.7
 require (
 	github.com/goccy/go-yaml v1.19.2
 	github.com/kballard/go-shellquote v0.0.0-20180428030007-95032a82bc51
-	github.com/onsi/ginkgo/v2 v2.40.1
+	github.com/onsi/ginkgo/v2 v2.40.2
 	github.com/onsi/gomega v1.47.3
 	github.com/skevetter/devpod v0.26.3
 	github.com/skevetter/log v0.0.0-20260106023547-bfd26ab1367c
